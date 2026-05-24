@@ -1,0 +1,546 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  background: #f7f7f8;
+  color: #1e1e1e;
+}
+
+img {
+  width: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.section {
+  max-width: 1200px;
+  margin: 20px auto;
+  background: white;
+}
+
+/* SECTION 1 */
+.smart-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 20px;
+  padding: 20px 60px;
+}
+
+/* LEFT */
+.smart-left {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(255, 255, 255, 0.9) 0%,
+      rgba(255, 255, 255, 0.12) 60%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(180deg, #f3ede3 0%, #c8c0b4 52%, #8e887e 100%);
+  border-radius: 20px;
+  padding: 28px;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 28px 0;
+}
+
+.section-label {
+  font-size: 15px;
+  line-height: 142%;
+  letter-spacing: 0;
+  color: #777;
+  text-transform: uppercase;
+}
+
+.smart-left img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
+  margin-top: auto;
+  display: block;
+}
+
+.smart-overlay {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+.smart-overlay span {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  opacity: 0.95;
+  margin-bottom: 15px;
+}
+
+.smart-overlay h1 {
+  font-family: "Poppins", sans-serif;
+  font-size: 110px;
+  font-weight: 600;
+  line-height: 0.7;
+  letter-spacing: -0.07em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* RIGHT */
+
+.smart-right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* CONTENT */
+
+.smart-content {
+  background: #f7f7f8;
+  border-radius: 20px;
+  padding: 30px 0px;
+}
+
+.smart-content h2 {
+  max-width: 540px;
+  margin: 0 auto;
+  font-size: 31px;
+  line-height: 120%;
+  letter-spacing: -0.03em;
+  text-align: center;
+  color: #1f1f1f;
+}
+
+/* FEATURE */
+
+.feature-list {
+  margin-top: 30px;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto 1fr;
+  align-items: center;
+}
+
+.feature-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  letter-spacing: -0.03em;
+  margin: 0 40px;
+}
+
+.feature-item img {
+  width: 28px;
+  height: 28px;
+}
+
+.feature-item p {
+  font-size: 17px;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.divider {
+  width: 1px;
+  height: 90px;
+  background: #d3d3d3;
+}
+
+/* IMAGE */
+
+.smart-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.smart-banner img {
+  height: 454px;
+  object-fit: cover;
+}
+
+.smart-banner button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: none;
+  background: #827c6c;
+  color: #ffffff;
+  padding: 16px 34px;
+  border-radius: 56px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.smart-banner button:hover {
+  opacity: 0.9;
+}
+
+.smart-banner img,
+.smart-left img {
+  transition: transform 0.5s ease;
+}
+
+.smart-banner:hover img,
+.smart-left:hover img {
+  transform: scale(1.03);
+}
+
+/* SECTION 2 */
+.chair-section {
+  display: grid;
+  grid-template-columns: 1.2fr 1.1fr 0.7fr;
+  grid-template-areas:
+    "heading main side"
+    "accordion main side";
+  gap: 12px;
+  min-height: 600px;
+}
+
+.chair-heading {
+  margin-top: 20px;
+  grid-area: heading;
+  padding: 40px 40px 0;
+}
+
+.chair-heading h2 {
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.02;
+  letter-spacing: -0.06em;
+
+  color: #3e2d24;
+}
+
+.chair-accordion {
+  grid-area: accordion;
+  align-self: start;
+  padding: 0 40px 40px;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #d9d9d9;
+  padding: 14px 0;
+}
+
+.accordion-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 15px;
+}
+
+.accordion-item p {
+  margin-top: 10px;
+
+  max-width: 310px;
+
+  font-size: 13px;
+  line-height: 1.55;
+
+  color: #6f6f6f;
+}
+
+.chair-main-img {
+  grid-area: main;
+  height: 100%;
+  padding: 40px 0;
+}
+
+.chair-side-img {
+  grid-area: side;
+  padding: 40px 0;
+}
+
+.chair-main-img img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.chair-side-img img {
+  height: 60%;
+  object-fit: cover;
+}
+
+.chair-main-img img,
+.chair-side-img img {
+  transition: transform 0.5s ease;
+}
+
+.chair-main-img:hover img,
+.chair-side-img:hover img {
+  transform: scale(1.03);
+}
+
+/* SECTION 3 */
+
+.wedding-section {
+  background: #fffaf3;
+  padding: 30px 60px;
+}
+
+.wedding-label {
+  text-align: center;
+  font-size: 13px;
+  font-style: italic;
+  font-weight: 700;
+  color: #fff9f5;
+  margin-bottom: 28px;
+}
+
+.wedding-grid {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 54px;
+  min-height: 620px;
+}
+
+.wedding-block {
+  max-width: 560px;
+  text-align: center;
+}
+
+.wedding-block h2 {
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: -0.05em;
+  margin-bottom: 14px;
+}
+
+.wedding-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.wedding-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.wedding-tabs span {
+  font-size: 12px;
+  color: #9b8f84;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.wedding-tabs span.active {
+  color: #3e2d24;
+}
+
+.wedding-block p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #6f665f;
+}
+
+.wedding-img {
+  position: absolute;
+  object-fit: cover;
+}
+
+.img-1 {
+  width: 120px;
+  height: 160px;
+  left: 0;
+  top: 70px;
+}
+
+.img-2 {
+  width: 170px;
+  height: 210px;
+  left: 30px;
+  top: 340px;
+}
+
+.img-3 {
+  width: 180px;
+  height: 220px;
+  right: 10px;
+  top: 70px;
+}
+
+.img-4 {
+  width: 120px;
+  height: 160px;
+  right: 70px;
+  top: 400px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 769px) {
+  /* SECTION 1 */
+  .smart-grid {
+    grid-template-columns: 1fr;
+    padding: 10px 20px;
+  }
+
+  .smart-content {
+    padding: 20px 20px;
+  }
+
+  .feature-list {
+    grid-template-columns: 1fr;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .feature-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: none;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    padding: 20px 0;
+    border-top: 1px solid #dcdcdc;
+  }
+
+  .feature-item p {
+    text-align: left;
+    line-height: 1.2;
+  }
+
+  .smart-left img {
+    height: 360px;
+  }
+
+  .smart-overlay {
+    left: 24px;
+    bottom: 24px;
+  }
+
+  .smart-overlay h1 {
+    font-size: 72px;
+  }
+
+  .smart-banner img {
+    height: 320px;
+  }
+
+  /* SECTION 2 */
+
+  .chair-section {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "heading"
+      "main"
+      "side"
+      "accordion";
+    gap: 20px;
+    padding: 0 40px;
+  }
+
+  .chair-heading {
+    padding: 0;
+  }
+
+  .chair-heading h2 {
+    font-size: 30px;
+    padding: 0;
+    line-height: 1.05;
+  }
+
+  .chair-main-img {
+    padding: 0;
+  }
+
+  .chair-main-img img {
+    height: auto;
+    object-fit: cover;
+  }
+
+  .chair-side-img {
+    padding: 0;
+  }
+
+  .chair-side-img img {
+    width: 60%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .chair-accordion {
+    margin-top: 0;
+    padding: 0;
+  }
+
+  .accordion-item p {
+    max-width: 100%;
+  }
+
+  /* SECTION 3 */
+  .wedding-section {
+    padding: 40px 24px;
+  }
+
+  .wedding-grid {
+    gap: 46px;
+    min-height: auto;
+  }
+
+  .wedding-img {
+    display: none;
+  }
+
+  .wedding-block h2 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 426px) {
+  .smart-content h2 {
+    font-size: 25px;
+  }
+
+  .feature-item p {
+    font-size: 15px;
+  }
+
+  /* SECTION 2 */
+  .chair-section {
+    padding: 24px 20px;
+  }
+
+  .chair-heading h2 {
+    font-size: 30px;
+  }
+  /* SECTION 3 */
+  .wedding-block h2 {
+    font-size: 26px;
+  }
+
+  .wedding-tabs {
+    gap: 8px;
+  }
+
+  .wedding-block p {
+    font-size: 12px;
+  }
+}
